@@ -6,4 +6,4 @@ Write a program `entab` that replaces strings of blanks by the minimum number of
 if you have one space, replace it with a space.
 if you have a number of spaces that is greater than the length of a tab stop, you can do a modulo to get the number of spaces to add beyond the number of tabs. i suppose you could do an integer division to get the number of tabs, and the number of spaces.
 
-now how does the number of spaces affect the 
+now how does the number of spaces affect the tab position constraint?
