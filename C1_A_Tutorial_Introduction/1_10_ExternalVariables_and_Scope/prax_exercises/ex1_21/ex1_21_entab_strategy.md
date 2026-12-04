@@ -17,4 +17,4 @@ now how does the number of spaces affect the tab position constraint?
 I think as before, we can keep track of the column position, to determine how many spaces/tabs until the next tab stop?
 So what is the significance of having tab stops, we we are simply replacing the total number of spaces with a minimal number comibnation of tabs and spaces? 
 
-Possibly, we wan more or less use the detab program, but instead store the original line in an array, process it, a character at a time to get the spaces to process, then copying the updated line to a new array; however, what hppens if there are multiple sets of 'multi-space-char' instances? how do we process this?
+Possibly, we want more or less use the detab program, but instead store the original line in an array, process it, a character at a time to get the spaces to process, then copying the updated line to a new array; however, what happens if there are multiple sets of 'multi-space-char' instances in a single line? how do we process this?
