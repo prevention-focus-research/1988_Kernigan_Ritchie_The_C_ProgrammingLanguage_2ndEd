@@ -18,3 +18,14 @@ I think as before, we can keep track of the column position, to determine how ma
 So what is the significance of having tab stops, we we are simply replacing the total number of spaces with a minimal number comibnation of tabs and spaces? 
 
 Possibly, we want more or less use the detab program, but instead store the original line in an array, process it, a character at a time to get the spaces to process, then copying the updated line to a new array; however, what happens if there are multiple sets of 'multi-space-char' instances in a single line? how do we process this?
+
+### smart friend hints:
+
+In plain terms, `entab` is the opposite of `detab`. Instead of expanding tab characters into spaces, your program reads text and **compresses runs of spaces into tab characters** wherever possible while keeping the exact same visual column alignment.
+
+Here is what the prompt is asking you to think through:
+
+* **Preserve visual spacing:** If someone looks at the output in an editor or terminal with fixed tab stops, every word and character should sit in the same horizontal column as in the original input.
+* **Minimize characters used:** Whenever a sequence of spaces reaches or crosses a tab stop, use a tab character (`\t`) to jump to that stop rather than writing multiple spaces (`' '`), filling any remaining gap up to the next stop with spaces.
+* **Match `detab`'s tab stops:** Use the same spacing intervals (such as every `N` columns, often 8 in K&R examples) that your `detab` implementation uses so the two programs behave as exact inverses.
+* **Break the tie at a tab stop:** Suppose you are currently one column before a tab stop and there is a single blank there. Both a single space and a tab will land you right on that tab stop—decide which one your program should emit and be consistent.
