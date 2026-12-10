@@ -19,6 +19,15 @@ So what is the significance of having tab stops, we we are simply replacing the 
 
 Possibly, we want more or less use the detab program, but instead store the original line in an array, process it, a character at a time to get the spaces to process, then copying the updated line to a new array; however, what happens if there are multiple sets of 'multi-space-char' instances in a single line? how do we process this?
 
+examples:
+
+hello   world
+hello       world
+            hello world
+hello   world   what's good?
+
+
+
 ### smart friend hints:
 
 In plain terms, `entab` is the opposite of `detab`. Instead of expanding tab characters into spaces, your program reads text and **compresses runs of spaces into tab characters** wherever possible while keeping the exact same visual column alignment.
