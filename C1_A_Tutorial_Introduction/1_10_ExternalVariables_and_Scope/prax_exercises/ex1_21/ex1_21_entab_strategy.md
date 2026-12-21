@@ -27,6 +27,8 @@ hello       world
 hello   world   what's good?
 
 
+so process each line, how do we know if we will be encountering a stretch of spaces. everytime we encounter a stretch of spaces, we have to keep track of the length and the location in the original line, somehow. but it's not clear if we have learned enough programming structures.
+
 
 ### smart friend hints:
 
