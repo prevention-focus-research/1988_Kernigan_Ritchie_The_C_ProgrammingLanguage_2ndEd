@@ -27,7 +27,11 @@ hello       world
 hello   world   what's good?
 
 
-so process each line, how do we know if we will be encountering a stretch of spaces. everytime we encounter a stretch of spaces, we have to keep track of the length and the location in the original line, somehow. but it's not clear if we have learned enough programming structures.
+so process each line, how do we know if we will be encountering a stretch of spaces. everytime we encounter a stretch of spaces, we have to keep track of the length and the location in the original line, somehow. but it's not clear if we have learned enough programming structures in chapter 1 to accomplish this?
+
+While loop -- so when you hit a space character `' '`, that could trigger a `while` loop -- that keeps looping until a non-space character or `'\n'` is encountered. this would allow us to determine the length of the 'space span', and calculate the correct number of tabs and spaces needed to cover the span. once we have this information, we can output that to the new line, and then continue processing the original line.
+
+need to thinka about how to process the column variable -- is it the same as the 
 
 
 ### smart friend hints:
