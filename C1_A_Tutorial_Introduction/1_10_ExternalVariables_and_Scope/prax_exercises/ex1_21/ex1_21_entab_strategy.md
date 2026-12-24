@@ -31,7 +31,30 @@ so process each line, how do we know if we will be encountering a stretch of spa
 
 While loop -- so when you hit a space character `' '`, that could trigger a `while` loop -- that keeps looping until a non-space character or `'\n'` is encountered. this would allow us to determine the length of the 'space span', and calculate the correct number of tabs and spaces needed to cover the span. once we have this information, we can output that to the new line, and then continue processing the original line.
 
-need to thinka about how to process the column variable -- is it the same as the 
+need to think about how to process the column variable -- is it the same as the column variable in detab? do we need two copies -- one to keep track of the column position for the original line, and another for the 'entabbed' line?
+
+
+Let's go through each example to see how our program should handle each case:
+
+# example 1:
+
+hello   world
+
+checks each character while it's not the `'\n'` character. 
+if it encounters a space -- start a while loop until the next character is not a space charcter
+need to count the number of times the loop *loops* so that we can know determine the length of the 'space span'!
+
+i suppose we continue advancing the space col while we process the spaces in a 'space span'.
+
+
+
+
+hello       world
+            hello world
+hello   world   what's good?
+
+
+
 
 
 ### smart friend hints:
