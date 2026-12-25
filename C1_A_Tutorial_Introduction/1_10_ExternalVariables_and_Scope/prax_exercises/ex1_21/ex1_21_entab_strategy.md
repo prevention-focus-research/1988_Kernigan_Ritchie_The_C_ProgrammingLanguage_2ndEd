@@ -46,8 +46,7 @@ need to count the number of times the loop *loops* so that we can know determine
 
 i suppose we continue advancing the space col while we process the spaces in a 'space span'.
 
-
-
+# example 2: 
 
 hello       world
             hello world
