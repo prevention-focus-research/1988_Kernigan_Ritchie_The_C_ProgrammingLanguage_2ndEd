@@ -14,7 +14,7 @@ int main(void)
     int spaces;
 
     while ((c = getchar()) != EOF) {
-        if (c == '\s') {
+        if (c == ' ') {
             /* Calculate spaces needed to reach the next tab stop */
             spaces = TABSTOP - (col % TABSTOP);
             while (spaces > 0) {
